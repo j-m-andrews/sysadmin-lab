@@ -15,7 +15,7 @@ roles.
 - Day 1-2: User and Group Management
 - Day 3: systemd Service Management
 - Day 4: Networking Fundamentals
-- Day 5: Logs and the systemd Jornal
+- Day 5: Logs and the systemd Journal
 - Day 6: IT Service Management with GLPI
 
 ## Author
